@@ -1,4 +1,4 @@
-<!-- Projects module: section with project cards including GitHub and live demo overlays. -->
+<!-- Projects module: section with cohesive project cards aligned with GitHub profile README. -->
 <section class="projects" id="projects" aria-label="Proyectos">
   <div class="projects-container">
     <!-- [ Section header ] -->
@@ -13,50 +13,23 @@
     <!-- [ Project cards grid ] -->
     <div class="projects-grid">
       <!-- ── Sub-module 6.1: Project — Lucho Díaz Shop ── -->
-      <article
-        class="project-card reveal"
-        aria-label="Proyecto: Lucho Díaz Shop"
-      >
+      <article class="project-card reveal" aria-label="Proyecto: Lucho Díaz Shop">
         <div class="project-image pi1">
+          <span class="project-category" data-i18n="projects.catFrontend">Frontend</span>
           <img
             src="public/img/proyect/tienda.png"
             alt="Captura del proyecto Lucho Díaz Shop"
             class="project-img"
             loading="lazy"
           />
-
-          <div class="project-overlay">
-            <div class="project-links">
-              <a
-                href="https://github.com/jose2520/tiendalucho"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver Lucho Díaz Shop en GitHub"
-                title="Ver en GitHub"
-              >
-                <i class="fab fa-github" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://jose2520.github.io/tiendalucho/#tienda"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver demo en vivo de Lucho Díaz Shop"
-                title="Ver demo en vivo"
-              >
-                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
         </div>
 
         <div class="project-body">
           <div class="project-tags" role="list" aria-label="Tecnologías usadas">
             <span class="ptag js" role="listitem">JavaScript</span>
-            <span class="ptag api" role="listitem">HTML5</span>
+            <span class="ptag html" role="listitem">HTML5</span>
             <span class="ptag css" role="listitem">CSS3</span>
-            <span class="ptag react" role="listitem">Canvas</span>
+            <span class="ptag canvas" role="listitem">Canvas</span>
           </div>
           <h3 data-i18n="projects.p1title">Lucho Díaz Shop</h3>
           <p data-i18n="projects.p1desc">
@@ -64,52 +37,38 @@
             tiempo real, animaciones Canvas, accesibilidad WCAG 2.1 y checkout
             vía WhatsApp.
           </p>
+          <div class="project-footer-links">
+            <a
+              href="https://github.com/jose2520/tiendalucho"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver Lucho Díaz Shop en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="projects.repoBtn">GitHub</span>
+            </a>
+            <a
+              href="https://jose2520.github.io/tiendalucho/#tienda"
+              class="project-link-btn primary"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver demo en vivo de Lucho Díaz Shop"
+            >
+              <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> <span data-i18n="projects.demoBtn">Demo en vivo</span>
+            </a>
+          </div>
         </div>
       </article>
       <!-- /project-card 1 -->
 
       <!-- ── Sub-module 6.2: Project — Firmeza ── -->
-      <article
-        class="project-card reveal"
-        aria-label="Proyecto: Firmeza"
-      >
+      <article class="project-card reveal" aria-label="Proyecto: Firmeza">
         <div class="project-image pi2">
-          <div class="project-overlay">
-            <div class="project-links">
-              <a
-                href="https://github.com/jose2520/Firmeza-jd"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver Firmeza API en GitHub"
-                title="GitHub · API"
-              >
-                <i class="fas fa-server" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://github.com/jose2520/Firmeza_frontn"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver Firmeza Web en GitHub"
-                title="GitHub · Web"
-              >
-                <i class="fas fa-globe" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://github.com/jose2520/Firmeza_frontend"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver Firmeza Mobile en GitHub"
-                title="GitHub · Mobile"
-              >
-                <i class="fas fa-mobile-alt" aria-hidden="true"></i>
-              </a>
+          <span class="project-category" data-i18n="projects.catFullStackMobile">Full-Stack &amp; Mobile</span>
+          <div class="project-screen-art" aria-hidden="true">
+            <div class="project-art-badge">
+              <i class="fas fa-truck-fast project-art-icon"></i>
             </div>
-          </div>
-          <div class="project-screen-art dark-art" aria-hidden="true">
-            <i class="fas fa-truck-fast project-art-icon"></i>
             <div class="art-lines">
               <div class="art-line"></div>
               <div class="art-line"></div>
@@ -120,12 +79,12 @@
 
         <div class="project-body">
           <div class="project-tags" role="list" aria-label="Tecnologías usadas">
-            <span class="ptag python" role="listitem">C# .NET 10</span>
-            <span class="ptag css" role="listitem">PostgreSQL</span>
+            <span class="ptag dotnet" role="listitem">C# .NET 10</span>
+            <span class="ptag pg" role="listitem">PostgreSQL</span>
             <span class="ptag react" role="listitem">React</span>
             <span class="ptag react" role="listitem">React Native</span>
-            <span class="ptag api" role="listitem">Expo</span>
-            <span class="ptag css" role="listitem">TypeScript</span>
+            <span class="ptag expo" role="listitem">Expo</span>
+            <span class="ptag ts" role="listitem">TypeScript</span>
           </div>
           <h3 data-i18n="projects.p2title">Firmeza</h3>
           <p data-i18n="projects.p2desc">
@@ -133,42 +92,47 @@
             maquinaria pesada con Clean Architecture, facturación PDF, JWT y
             112 tests.
           </p>
+          <div class="project-footer-links">
+            <a
+              href="https://github.com/jose2520/Firmeza-jd"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver Firmeza API en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span>API</span>
+            </a>
+            <a
+              href="https://github.com/jose2520/Firmeza_frontn"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver Firmeza Web en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span>Web</span>
+            </a>
+            <a
+              href="https://github.com/jose2520/Firmeza_frontend"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver Firmeza Mobile en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span>Mobile</span>
+            </a>
+          </div>
         </div>
       </article>
       <!-- /project-card 2 -->
 
       <!-- ── Sub-module 6.3: Project — SkillHub ── -->
-      <article
-        class="project-card reveal"
-        aria-label="Proyecto: SkillHub"
-      >
+      <article class="project-card reveal" aria-label="Proyecto: SkillHub">
         <div class="project-image pi3">
-          <div class="project-overlay">
-            <div class="project-links">
-              <a
-                href="https://github.com/jose2520/SkillHub_back"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver SkillHub API en GitHub"
-                title="GitHub · API"
-              >
-                <i class="fas fa-server" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://github.com/jose2520/SkillHub_front"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver SkillHub Web en GitHub"
-                title="GitHub · Web"
-              >
-                <i class="fas fa-globe" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
+          <span class="project-category" data-i18n="projects.catFullStack">Full-Stack</span>
           <div class="project-screen-art" aria-hidden="true">
-            <i class="fas fa-calendar-check project-art-icon"></i>
+            <div class="project-art-badge">
+              <i class="fas fa-calendar-check project-art-icon"></i>
+            </div>
             <div class="art-dots">
               <span></span><span></span><span></span>
             </div>
@@ -177,11 +141,11 @@
 
         <div class="project-body">
           <div class="project-tags" role="list" aria-label="Tecnologías usadas">
-            <span class="ptag python" role="listitem">C# .NET 10</span>
-            <span class="ptag css" role="listitem">PostgreSQL</span>
-            <span class="ptag react" role="listitem">Docker</span>
+            <span class="ptag dotnet" role="listitem">C# .NET 10</span>
+            <span class="ptag pg" role="listitem">PostgreSQL</span>
+            <span class="ptag docker" role="listitem">Docker</span>
             <span class="ptag react" role="listitem">React</span>
-            <span class="ptag css" role="listitem">Tailwind CSS</span>
+            <span class="ptag tailwind" role="listitem">Tailwind CSS</span>
           </div>
           <h3 data-i18n="projects.p3title">SkillHub</h3>
           <p data-i18n="projects.p3desc">
@@ -189,45 +153,51 @@
             calendario interactivo, certificados PDF con marca de agua,
             importación Excel y 88 tests.
           </p>
+          <div class="project-footer-links">
+            <a
+              href="https://github.com/jose2520/SkillHub_back"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver SkillHub API en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span>API</span>
+            </a>
+            <a
+              href="https://github.com/jose2520/SkillHub_front"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver SkillHub Web en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span>Web</span>
+            </a>
+          </div>
         </div>
       </article>
       <!-- /project-card 3 -->
 
       <!-- ── Sub-module 6.4: Project — Riwi Connect ── -->
-      <article
-        class="project-card reveal"
-        aria-label="Proyecto: Riwi Connect"
-      >
+      <article class="project-card reveal" aria-label="Proyecto: Riwi Connect">
         <div class="project-image pi4">
-          <div class="project-overlay">
-            <div class="project-links">
-              <a
-                href="https://github.com/MeliRodriguezB/Riwi_Connect"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver Riwi Connect en GitHub"
-                title="Ver en GitHub"
-              >
-                <i class="fab fa-github" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-          <div class="project-screen-art dark-art" aria-hidden="true">
-            <i class="fas fa-brain project-art-icon"></i>
+          <span class="project-category" data-i18n="projects.catFullStackAI">Full-Stack &amp; IA</span>
+          <div class="project-screen-art" aria-hidden="true">
             <div class="art-pulse"></div>
+            <div class="project-art-badge">
+              <i class="fas fa-brain project-art-icon"></i>
+            </div>
           </div>
         </div>
 
         <div class="project-body">
           <div class="project-tags" role="list" aria-label="Tecnologías usadas">
             <span class="ptag python" role="listitem">Python</span>
-            <span class="ptag node" role="listitem">Flask</span>
-            <span class="ptag css" role="listitem">PostgreSQL</span>
+            <span class="ptag flask" role="listitem">Flask</span>
+            <span class="ptag pg" role="listitem">PostgreSQL</span>
             <span class="ptag js" role="listitem">JavaScript</span>
-            <span class="ptag vue" role="listitem">Vite</span>
-            <span class="ptag react" role="listitem">Docker</span>
-            <span class="ptag api" role="listitem">Gemini API</span>
+            <span class="ptag vite" role="listitem">Vite</span>
+            <span class="ptag docker" role="listitem">Docker</span>
+            <span class="ptag ai" role="listitem">Gemini API</span>
           </div>
           <h3 data-i18n="projects.p4title">Riwi Connect</h3>
           <p data-i18n="projects.p4desc">
@@ -235,32 +205,29 @@
             técnica, perfilamiento profesional con IA y recomendación por
             habilidades complementarias.
           </p>
+          <div class="project-footer-links">
+            <a
+              href="https://github.com/MeliRodriguezB/Riwi_Connect"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver Riwi Connect en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="projects.repoBtn">GitHub</span>
+            </a>
+          </div>
         </div>
       </article>
       <!-- /project-card 4 -->
 
       <!-- ── Sub-module 6.5: Project — Comercializadora El Roble ── -->
-      <article
-        class="project-card reveal"
-        aria-label="Proyecto: Comercializadora El Roble"
-      >
-        <div class="project-image pi3">
-          <div class="project-overlay">
-            <div class="project-links">
-              <a
-                href="https://github.com/jose2520/Comercializadora-Agr-cola-El-Roble"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver Comercializadora El Roble en GitHub"
-                title="Ver en GitHub"
-              >
-                <i class="fab fa-github" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
+      <article class="project-card reveal" aria-label="Proyecto: Comercializadora El Roble">
+        <div class="project-image pi5">
+          <span class="project-category" data-i18n="projects.catBackend">Backend</span>
           <div class="project-screen-art" aria-hidden="true">
-            <i class="fas fa-scale-balanced project-art-icon"></i>
+            <div class="project-art-badge">
+              <i class="fas fa-scale-balanced project-art-icon"></i>
+            </div>
             <div class="art-bars">
               <span></span><span></span><span></span><span></span>
             </div>
@@ -269,9 +236,9 @@
 
         <div class="project-body">
           <div class="project-tags" role="list" aria-label="Tecnologías usadas">
-            <span class="ptag python" role="listitem">C# .NET 10</span>
-            <span class="ptag css" role="listitem">LINQ</span>
-            <span class="ptag node" role="listitem">Clean Architecture</span>
+            <span class="ptag dotnet" role="listitem">C# .NET 10</span>
+            <span class="ptag linq" role="listitem">LINQ</span>
+            <span class="ptag arch" role="listitem">Clean Architecture</span>
             <span class="ptag api" role="listitem">REST API</span>
           </div>
           <h3 data-i18n="projects.p5title">Comercializadora El Roble</h3>
@@ -280,32 +247,29 @@
             agrícolas, conversión TRM en vivo (API Datos Abiertos Colombia) y 6
             reportes gerenciales.
           </p>
+          <div class="project-footer-links">
+            <a
+              href="https://github.com/jose2520/Comercializadora-Agr-cola-El-Roble"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver Comercializadora El Roble en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="projects.repoBtn">GitHub</span>
+            </a>
+          </div>
         </div>
       </article>
       <!-- /project-card 5 -->
 
       <!-- ── Sub-module 6.6: Project — Cooperativa El Progreso ── -->
-      <article
-        class="project-card reveal"
-        aria-label="Proyecto: Cooperativa El Progreso"
-      >
-        <div class="project-image pi2">
-          <div class="project-overlay">
-            <div class="project-links">
-              <a
-                href="https://github.com/jose2520/CF-el-progreso"
-                class="plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver Cooperativa El Progreso en GitHub"
-                title="Ver en GitHub"
-              >
-                <i class="fab fa-github" aria-hidden="true"></i>
-              </a>
+      <article class="project-card reveal" aria-label="Proyecto: Cooperativa El Progreso">
+        <div class="project-image pi6">
+          <span class="project-category" data-i18n="projects.catBackend">Backend</span>
+          <div class="project-screen-art" aria-hidden="true">
+            <div class="project-art-badge">
+              <i class="fas fa-building-columns project-art-icon"></i>
             </div>
-          </div>
-          <div class="project-screen-art dark-art" aria-hidden="true">
-            <i class="fas fa-building-columns project-art-icon"></i>
             <div class="art-lines">
               <div class="art-line"></div>
               <div class="art-line"></div>
@@ -316,9 +280,9 @@
 
         <div class="project-body">
           <div class="project-tags" role="list" aria-label="Tecnologías usadas">
-            <span class="ptag python" role="listitem">C# .NET 10</span>
-            <span class="ptag css" role="listitem">LINQ</span>
-            <span class="ptag node" role="listitem">N-Tier Architecture</span>
+            <span class="ptag dotnet" role="listitem">C# .NET 10</span>
+            <span class="ptag linq" role="listitem">LINQ</span>
+            <span class="ptag arch" role="listitem">N-Tier Architecture</span>
           </div>
           <h3 data-i18n="projects.p6title">Cooperativa El Progreso</h3>
           <p data-i18n="projects.p6desc">
@@ -326,6 +290,17 @@
             con gestión de asociados, depósitos/retiros auditados, consulta TRM
             y reportes.
           </p>
+          <div class="project-footer-links">
+            <a
+              href="https://github.com/jose2520/CF-el-progreso"
+              class="project-link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver Cooperativa El Progreso en GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="projects.repoBtn">GitHub</span>
+            </a>
+          </div>
         </div>
       </article>
       <!-- /project-card 6 -->

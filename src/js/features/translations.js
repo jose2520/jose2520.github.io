@@ -41,6 +41,13 @@ const translations = {
     projects: {
       title: "Mis Aventuras",
       sub: "Un vistazo a los mundos que he construido",
+      catFrontend: "Frontend",
+      catFullStackMobile: "Full-Stack &amp; Mobile",
+      catFullStack: "Full-Stack",
+      catFullStackAI: "Full-Stack &amp; IA",
+      catBackend: "Backend",
+      repoBtn: "GitHub",
+      demoBtn: "Demo en vivo",
       p1title: "Lucho Díaz Shop",
       p1desc: "E-commerce modular con carrito persistente, filtros dinámicos en tiempo real, animaciones Canvas, accesibilidad WCAG 2.1 y checkout vía WhatsApp.",
       p2title: "Firmeza",
@@ -70,6 +77,8 @@ const translations = {
       success: "¡Mensaje enviado! Te responderé pronto"
     },
     footer: {
+      tagline: "Algoritmo y diseño en perfecta simetría.",
+      navContact: "Contacto",
       copy: "© 2026 — Diseñado con alegría y código. Hecho con",
       col: "en Colombia"
     },
@@ -121,6 +130,13 @@ const translations = {
     projects: {
       title: "My Adventures",
       sub: "A glimpse into the worlds I've built",
+      catFrontend: "Frontend",
+      catFullStackMobile: "Full-Stack &amp; Mobile",
+      catFullStack: "Full-Stack",
+      catFullStackAI: "Full-Stack &amp; AI",
+      catBackend: "Backend",
+      repoBtn: "GitHub",
+      demoBtn: "Live Demo",
       p1title: "Lucho Díaz Shop",
       p1desc: "Modular e-commerce storefront with persistent cart, real-time dynamic filters, Canvas animations, WCAG 2.1 accessibility, and WhatsApp checkout.",
       p2title: "Firmeza",
@@ -150,6 +166,8 @@ const translations = {
       success: "Message sent! I'll reply soon"
     },
     footer: {
+      tagline: "Algorithm and design in perfect symmetry.",
+      navContact: "Contact",
       copy: "© 2026 — Designed with joy and code. Made with",
       col: "in Colombia"
     },

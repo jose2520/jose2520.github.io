@@ -1,35 +1,83 @@
-<!-- Footer module: footer with logo, copyright, and social links. -->
-<footer class="footer" id="mod-footer" role="contentinfo">
+<!-- Footer module: cohesive studio footer with brand tagline, quick nav, real social links, and back-to-top action. -->
+<footer class="footer" role="contentinfo">
   <div class="footer-container">
-    <!-- Logo -->
-    <div class="footer-logo" aria-label="Jose.dev">
-      <span class="logo-j">Jose</span><span class="logo-dot">.dev</span>
+    <!-- Top tier: brand, quick navigation, social + back-to-top -->
+    <div class="footer-main">
+      <!-- Brand identity -->
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo" aria-label="Jose.dev — Ir al inicio">
+          <span class="logo-j">Jose</span><span class="logo-dot">.dev</span>
+        </a>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          Algoritmo y diseño en perfecta simetría.
+        </p>
+      </div>
+
+      <!-- Quick navigation -->
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <a href="#about" data-i18n="nav.about">Mi Historia</a>
+        <a href="#tools" data-i18n="nav.tools">Herramientas</a>
+        <a href="#projects" data-i18n="nav.projects">Creaciones</a>
+        <a href="#contact" data-i18n="footer.navContact">Contacto</a>
+      </nav>
+
+      <!-- Social links & Back-to-top -->
+      <div class="footer-actions">
+        <div class="footer-social" role="list" aria-label="Redes sociales">
+          <a
+            href="https://github.com/jose2520"
+            class="soc-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            role="listitem"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <i class="fab fa-github" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/jose-de-carmen-d-901b39a4/"
+            class="soc-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            role="listitem"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a
+            href="mailto:josedelcarmen_diaz@outlook.com"
+            class="soc-btn"
+            role="listitem"
+            aria-label="Enviar correo"
+            title="Email"
+          >
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <a
+          href="#home"
+          class="back-to-top"
+          aria-label="Volver al inicio"
+          title="Volver arriba"
+        >
+          <i class="fas fa-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
     </div>
 
-    <!-- Copyright -->
-    <p class="footer-copy">
-      <span data-i18n="footer.copy">© 2026 — Diseñado con alegría y código. Hecho con</span>
-      <i class="fas fa-heart" style="color: var(--red)" aria-hidden="true"></i>
-      <span data-i18n="footer.col">en Colombia</span>
-    </p>
+    <!-- Bottom tier: copyright + signature -->
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        <span data-i18n="footer.copy">© 2026 — Diseñado con alegría y código. Hecho con</span>
+        <i class="fas fa-heart" aria-hidden="true"></i>
+        <span data-i18n="footer.col">en Colombia</span>
+      </p>
 
-    <!-- Social links -->
-    <div class="footer-social" role="list" aria-label="Redes sociales">
-      <a href="https://github.com/jose2520" class="soc-btn" role="listitem" aria-label="GitHub">
-        <i class="fab fa-github" aria-hidden="true"></i>
-      </a>
-      <a href="https://www.linkedin.com/in/jose-de-carmen-d-901b39a4/" class="soc-btn" role="listitem"
-        aria-label="LinkedIn">
-        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-      </a>
-      <a href="#" class="soc-btn" role="listitem" aria-label="X / Twitter">
-        <i class="fab fa-x-twitter" aria-hidden="true"></i>
-      </a>
-      <a href="#" class="soc-btn" role="listitem" aria-label="Instagram">
-        <i class="fab fa-instagram" aria-hidden="true"></i>
-      </a>
+      <span class="footer-signature">jose2520.github.io</span>
     </div>
-    <!-- /footer-social -->
   </div>
   <!-- /footer-container -->
 </footer>
