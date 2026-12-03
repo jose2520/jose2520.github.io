@@ -41,14 +41,18 @@ const translations = {
     projects: {
       title: "Mis Aventuras",
       sub: "Un vistazo a los mundos que he construido",
-      p1title: "tiendalucho \"LuchoDiaz\"",
-      p1desc: "Una tienda online que no solo vende, sino que enamora. Diseñada para comprar con total facilidad sin código, gestión total y pagos seguros con un toque de magia.",
-      p2title: "Ventana al Cielo",
-      p2desc: "Una app que te dice cómo está el día con todo amor. Visualizaciones dinámicas que convierten datos aburridos en una experiencia visual meteorológica.",
-      p3title: "Dashboard Cosmos",
-      p3desc: "Panel de control visual con datos en tiempo real. Gráficas animadas, diseño minimalista y métricas que cobran vida con cada actualización.",
-      p4title: "ChatBot IA",
-      p4desc: "Asistente inteligente que aprende y conversa. Integración con modelos de lenguaje modernos para una experiencia conversacional natural y fluida."
+      p1title: "Lucho Díaz Shop",
+      p1desc: "E-commerce modular con carrito persistente, filtros dinámicos en tiempo real, animaciones Canvas, accesibilidad WCAG 2.1 y checkout vía WhatsApp.",
+      p2title: "Firmeza",
+      p2desc: "Ecosistema comercial, logística de despachos a obra y alquiler de maquinaria pesada con Clean Architecture, facturación PDF, JWT y 112 tests.",
+      p3title: "SkillHub",
+      p3desc: "Plataforma de talleres e inscripciones con cupos en tiempo real, calendario interactivo, certificados PDF con marca de agua, importación Excel y 88 tests.",
+      p4title: "Riwi Connect",
+      p4desc: "Conformación inteligente de equipos de trabajo mediante evaluación técnica, perfilamiento profesional con IA y recomendación por habilidades complementarias.",
+      p5title: "Comercializadora El Roble",
+      p5desc: "Sistema de recepción en báscula, liquidación a productores agrícolas, conversión TRM en vivo (API Datos Abiertos Colombia) y 6 reportes gerenciales.",
+      p6title: "Cooperativa El Progreso",
+      p6desc: "Sistema transaccional de taquilla bancaria en arquitectura N-Capas con gestión de asociados, depósitos/retiros auditados, consulta TRM y reportes."
     },
     contact: {
       tag: "Contacto",
@@ -117,14 +121,18 @@ const translations = {
     projects: {
       title: "My Adventures",
       sub: "A glimpse into the worlds I've built",
-      p1title: "tiendalucho \"LuchoDiaz\"",
-      p1desc: "An online store that doesn't just sell, it captivates. Designed for easy shopping without code, total management, and secure payments with a touch of magic.",
-      p2title: "Ventana al Cielo",
-      p2desc: "An app that tells you how the day is with all love. Dynamic visualizations that turn boring data into a visual meteorological experience.",
-      p3title: "Cosmos Dashboard",
-      p3desc: "Visual dashboard with real-time data. Animated charts, minimalist design, and metrics that come to life with every update.",
-      p4title: "AI ChatBot",
-      p4desc: "Smart assistant that learns and chats. Integration with modern language models for a natural and fluent conversational experience."
+      p1title: "Lucho Díaz Shop",
+      p1desc: "Modular e-commerce storefront with persistent cart, real-time dynamic filters, Canvas animations, WCAG 2.1 accessibility, and WhatsApp checkout.",
+      p2title: "Firmeza",
+      p2desc: "Commercial ecosystem for construction dispatch logistics and heavy machinery rental built with Clean Architecture, PDF invoicing, JWT auth, and 112 tests.",
+      p3title: "SkillHub",
+      p3desc: "Workshop and enrollment platform featuring real-time seat tracking, interactive calendar, watermarked PDF certificates, Excel import, and 88 tests.",
+      p4title: "Riwi Connect",
+      p4desc: "Smart team formation platform combining technical assessments, AI-powered professional profiling, and complementary skill recommendations.",
+      p5title: "Comercializadora El Roble",
+      p5desc: "Weighbridge reception and agricultural producer settlement system with live TRM currency conversion (Colombia Open Data API) and 6 management reports.",
+      p6title: "Cooperativa El Progreso",
+      p6desc: "Transactional bank-teller system built on N-Tier Architecture with member management, audited deposits and withdrawals, live TRM lookup, and reporting."
     },
     contact: {
       tag: "Contact",

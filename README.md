@@ -168,10 +168,12 @@ MODULE 5 · Tools — My toy box
   └── Sub-module 5.3 → Databases (MySQL, MongoDB, Firebase…)
 
 MODULE 6 · Projects — My adventures
-  ├── Sub-module 6.1 → El Mercadito Digital
-  ├── Sub-module 6.2 → Ventana al Cielo
-  ├── Sub-module 6.3 → Dashboard Cosmos
-  └── Sub-module 6.4 → ChatBot AI
+  ├── Sub-module 6.1 → Lucho Díaz Shop
+  ├── Sub-module 6.2 → Firmeza (API · Web · Mobile)
+  ├── Sub-module 6.3 → SkillHub (API · Web)
+  ├── Sub-module 6.4 → Riwi Connect
+  ├── Sub-module 6.5 → Comercializadora El Roble
+  └── Sub-module 6.6 → Cooperativa El Progreso
 
 MODULE 7 · Contact — Shall we build something epic together?
   ├── Sub-module 7.1 → Contact info (email, location, social links)
@@ -314,7 +316,7 @@ Edit directly in the HTML modules and `index.html`:
 - **Description** → `<p class="hero-desc">`
 - **Stats** → `data-count="20"`, `data-count="3"`, `data-count="10"`
 - **Email** → `href="mailto:..."` in the contact module
-- **Projects** → Module 5, sub-modules 5.1 – 5.4
+- **Projects** → Module 6, sub-modules 6.1 – 6.6
 - **Tools** → Module 4, sub-modules 4.1 – 4.3
 
 ### Add a real photo

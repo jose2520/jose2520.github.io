@@ -85,19 +85,27 @@
   });
 
   /* ── PROJECT CARD 3D TILT ──────────────────────────────────────– */
-  document.querySelectorAll(".project-card").forEach((card) => {
-    card.addEventListener("mousemove", (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      card.style.transform = `translateY(-6px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg)`;
-      card.style.perspective = "800px";
-    });
+  function initProjectCardTilt() {
+    document.querySelectorAll(".project-card").forEach((card) => {
+      if (card.dataset.tiltAttached) return;
+      card.dataset.tiltAttached = "true";
 
-    card.addEventListener("mouseleave", () => {
-      card.style.transform = "";
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `translateY(-6px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg)`;
+        card.style.perspective = "800px";
+      });
+
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "";
+      });
     });
-  });
+  }
+
+  document.addEventListener("modulesLoaded", initProjectCardTilt);
+  initProjectCardTilt();
 
 
   /* ── CONTACT FORM HANDLING ────────────────────────────────────– */
