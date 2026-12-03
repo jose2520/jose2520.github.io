@@ -24,7 +24,7 @@ const translations = {
       title2: "De",
       title3: "El Teclado",
       role: "Junior Full Stack Developer | Creative Frontend Designer",
-      p1: "Programador y artista digital dedicado a transformar conceptos abstractos en realidades interactivas. Domino el Desarrollo <esm>Full Stack</em>, con especialidad en Frontend, fusionando técnica y diseño para crear experiencias cautivadoras.",
+      p1: "Programador y artista digital dedicado a transformar conceptos abstractos en realidades interactivas. Domino el Desarrollo <em>Full Stack</em>, con especialidad en Frontend, fusionando técnica y diseño para crear experiencias cautivadoras.",
       p2: "Mi viaje comenzó con una pregunta: <em>¿Cómo puedo hacer que se vea mejor?</em> Esa curiosidad me llevó al código, viendo variables y funciones como bloques para generar sonrisas.",
       p3: "Descubrí JavaScript y algoritmos, pero mi pasión es cuando el diseño vive. Desarrollo es arte: lógica como pincel, pantalla como lienzo infinito.",
       tag1: "Barranquilla, Colombia 🇨🇴",

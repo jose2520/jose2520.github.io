@@ -1,103 +1,112 @@
-<!-- About module: "About me" section with personal story, specialties, and decorations. -->
+<!-- About module: "About me" section with editorial layout, developer dossier card, and binary strip. -->
 <section class="about" id="about" aria-label="Sobre mí">
-    <!-- [ Two-column layout ] -->
-    <div class="about-container">
-        <!-- ── Sub-module 3.1: Side title ── -->
-        <div class="about-left reveal">
-            <div class="hero-tag">
-                <i class="fas fa-code" aria-hidden="true"></i> <span data-i18n="about.tag">Sobre mí</span>
-            </div>
+  <!-- [ Two-column layout ] -->
+  <div class="about-container">
+    <!-- ── Sub-module 4.1: Side title & specialties ── -->
+    <div class="about-left reveal">
+      <div class="hero-tag">
+        <i class="fas fa-code" aria-hidden="true"></i> <span data-i18n="about.tag">Sobre mí</span>
+      </div>
 
-            <h2 class="about-heading">
-                <span data-i18n="about.title1">Detrás</span><br /><span data-i18n="about.title2">De</span><br />
-                <span class="text-red underline-animated" data-i18n="about.title3">El Teclado</span>
-            </h2>
+      <h2 class="about-heading">
+        <span data-i18n="about.title1">Detrás</span><br />
+        <span data-i18n="about.title2">De</span><br />
+        <span class="text-red underline-animated" data-i18n="about.title3">El Teclado</span>
+      </h2>
 
-            <!-- Decorative line + icon -->
-            <div class="about-decoration" aria-hidden="true">
-                <span class="deco-line"></span>
-                <i class="fas fa-laptop-code deco-icon"></i>
-            </div>
+      <!-- Decorative accent divider -->
+      <div class="about-decoration" aria-hidden="true">
+        <span class="deco-icon-box">
+          <i class="fas fa-laptop-code deco-icon"></i>
+        </span>
+        <span class="deco-line"></span>
+      </div>
 
-            <!-- Skill chips -->
-            <div class="about-skills-chips" role="list" aria-label="Áreas de especialidad">
-                <span class="chip" role="listitem"><i class="fas fa-palette" aria-hidden="true"></i> UI/UX</span>
-                <span class="chip" role="listitem"><i class="fas fa-server" aria-hidden="true"></i> Backend</span>
-                <span class="chip" role="listitem"><i class="fas fa-server" aria-hidden="true"></i> Frontend</span>
-                <span class="chip" role="listitem"><i class="fas fa-mobile-alt" aria-hidden="true"></i> Mobile</span>
-                <span class="chip" role="listitem"><i class="fas fa-database" aria-hidden="true"></i> Database</span>
-            </div>
-        </div>
-        <!-- /about-left -->
-
-        <!-- ── Sub-module 3.2: Story card ── -->
-        <div class="about-right reveal">
-            <div class="about-card">
-                <!-- Decorative card corners -->
-                <div class="about-card-corner tl" aria-hidden="true"></div>
-                <div class="about-card-corner tr" aria-hidden="true"></div>
-                <div class="about-card-corner bl" aria-hidden="true"></div>
-                <div class="about-card-corner br" aria-hidden="true"></div>
-
-                <!-- File label with typing effect -->
-                <div class="typing-cursor-container" aria-hidden="true">
-                    <span class="typing-label">
-                        <i class="fas fa-terminal"></i> historia.js
-                    </span>
-                </div>
-
-                <!-- Story text -->
-                <p><em data-i18n="about.role">Junior Full Stack Developer | Creative Frontend Designer</em></p>
-                <p data-i18n="about.p1">
-                    Programador y artista digital dedicado a transformar conceptos abstractos en realidades
-                    interactivas. Domino el Desarrollo <esm>Full Stack</em>, con especialidad en Frontend, fusionando
-                        técnica y diseño para crear experiencias cautivadoras.
-                </p>
-                <p data-i18n="about.p2">
-                    Mi viaje comenzó con una pregunta: <em>¿Cómo puedo hacer que se vea mejor?</em> Esa curiosidad me
-                    llevó al código, viendo variables y funciones como bloques para generar sonrisas.
-                </p>
-                <p data-i18n="about.p3">
-                    Descubrí JavaScript y algoritmos, pero mi pasión es cuando el diseño vive. Desarrollo es arte:
-                    lógica como pincel, pantalla como lienzo infinito.
-                </p>
-
-                <!-- Personal info tags -->
-                <div class="about-tags" role="list">
-                    <span role="listitem">
-                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-                        <span data-i18n="about.tag1">Barranquilla, Colombia 🇨🇴</span>
-                    </span>
-                    <span role="listitem">
-                        <i class="fas fa-graduation-cap" aria-hidden="true"></i>
-                        <span data-i18n="about.tag2">Self-taught Developer</span>
-                    </span>
-                    <span role="listitem">
-                        <i class="fas fa-fire" aria-hidden="true"></i>
-                        <span data-i18n="about.tag3">Open to work</span>
-                    </span>
-                </div>
-            </div>
-            <!-- /about-card -->
-        </div>
-        <!-- /about-right -->
+      <!-- Skill chips -->
+      <div class="about-skills-chips" role="list" aria-label="Áreas de especialidad">
+        <span class="chip" role="listitem"><i class="fas fa-palette" aria-hidden="true"></i> UI/UX</span>
+        <span class="chip" role="listitem"><i class="fas fa-server" aria-hidden="true"></i> Backend</span>
+        <span class="chip" role="listitem"><i class="fas fa-code" aria-hidden="true"></i> Frontend</span>
+        <span class="chip" role="listitem"><i class="fas fa-mobile-alt" aria-hidden="true"></i> Mobile</span>
+        <span class="chip" role="listitem"><i class="fas fa-database" aria-hidden="true"></i> Database</span>
+      </div>
     </div>
-    <!-- /about-container -->
+    <!-- /about-left -->
 
-    <!-- [ Decorative binary strip ] -->
-    <div class="binary-strip" aria-hidden="true">
-        <div class="binary-strip-inner">
-            <span>01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
-                01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
-                01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
-                01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+    <!-- ── Sub-module 4.2: Story card ── -->
+    <div class="about-right reveal">
+      <div class="about-card">
+        <!-- Card top bar with terminal label -->
+        <div class="about-card-header" aria-hidden="true">
+          <div class="typing-cursor-container">
+            <span class="typing-label">
+              <i class="fas fa-terminal"></i> historia.js
             </span>
-            <span>01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
-                01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
-                01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
-                01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
-            </span>
+          </div>
+          <div class="about-window-dots">
+            <span></span><span></span><span></span>
+          </div>
         </div>
+
+        <!-- Card content -->
+        <div class="about-card-body">
+          <p class="about-role">
+            <em data-i18n="about.role">Junior Full Stack Developer | Creative Frontend Designer</em>
+          </p>
+
+          <div class="about-story">
+            <p data-i18n="about.p1">
+              Programador y artista digital dedicado a transformar conceptos abstractos en realidades
+              interactivas. Domino el Desarrollo <em>Full Stack</em>, con especialidad en Frontend, fusionando
+              técnica y diseño para crear experiencias cautivadoras.
+            </p>
+            <p data-i18n="about.p2">
+              Mi viaje comenzó con una pregunta: <em>¿Cómo puedo hacer que se vea mejor?</em> Esa curiosidad me
+              llevó al código, viendo variables y funciones como bloques para generar sonrisas.
+            </p>
+            <p data-i18n="about.p3">
+              Descubrí JavaScript y algoritmos, pero mi pasión es cuando el diseño vive. Desarrollo es arte:
+              lógica como pincel, pantalla como lienzo infinito.
+            </p>
+          </div>
+
+          <!-- Personal info tags -->
+          <div class="about-tags" role="list">
+            <span class="about-meta-pill" role="listitem">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              <span data-i18n="about.tag1">Barranquilla, Colombia 🇨🇴</span>
+            </span>
+            <span class="about-meta-pill" role="listitem">
+              <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+              <span data-i18n="about.tag2">Self-taught Developer</span>
+            </span>
+            <span class="about-meta-pill about-meta-pill--status" role="listitem">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="about.tag3">Open to work</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <!-- /about-card -->
     </div>
+    <!-- /about-right -->
+  </div>
+  <!-- /about-container -->
+
+  <!-- [ Decorative binary strip ] -->
+  <div class="binary-strip" aria-hidden="true">
+    <div class="binary-strip-inner">
+      <span>01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+        01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+        01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+        01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+      </span>
+      <span>01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+        01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+        01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+        01001000 01000101 01001100 01001100 01001111 00100000 01010111 01001111 01010010 01001100 01000100
+      </span>
+    </div>
+  </div>
 </section>
 <!-- /mod-about -->

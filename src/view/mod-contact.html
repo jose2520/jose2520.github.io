@@ -1,22 +1,22 @@
-<!-- Contact module: contact section with personal info and a form using EmailJS for submission. -->
+<!-- Contact module: contact section with personal info directory and EmailJS validated form. -->
 <section class="contact" id="contact" aria-label="Sección de contacto">
-  <!-- [ Animated background spheres ] -->
+  <!-- [ Subtle ambient background glow ] -->
   <div class="contact-bg-anim" aria-hidden="true">
     <div class="cb1"></div>
     <div class="cb2"></div>
-    <div class="cb3"></div>
   </div>
 
   <!-- [ Two-column layout ] -->
   <div class="contact-container">
-    <!-- ── Sub-module 6.1: Contact information ── -->
+    <!-- ── Sub-module 7.1: Contact information ── -->
     <div class="contact-left reveal">
       <div class="hero-tag">
         <i class="fas fa-envelope" aria-hidden="true"></i> <span data-i18n="contact.tag">Contacto</span>
       </div>
 
       <h2 class="contact-heading">
-        <span data-i18n="contact.title1">¿Hacemos algo</span><br /><strong data-text="ÉPICO" data-i18n="contact.title2">Épico</strong><span data-i18n="contact.title3"> juntos?</span>
+        <span data-i18n="contact.title1">¿Hacemos algo</span><br />
+        <strong data-i18n="contact.title2">Épico</strong><span data-i18n="contact.title3"> juntos?</span>
       </h2>
 
       <p class="contact-sub" data-i18n="contact.sub">
@@ -34,6 +34,7 @@
             <span class="ci-label">Email</span>
             <span class="ci-value">josedelcarmen_diaz@outlook.com</span>
           </div>
+          <i class="fas fa-arrow-right ci-arrow" aria-hidden="true"></i>
         </a>
 
         <a href="https://www.google.com/maps/place/Barranquilla,+Colombia" class="ci-item" target="_blank"
@@ -45,6 +46,7 @@
             <span class="ci-label" data-i18n="contact.locTitle">Ubicación</span>
             <span class="ci-value" data-i18n="contact.locValue">Barranquilla, Colombia 🇨🇴</span>
           </div>
+          <i class="fas fa-arrow-up-right-from-square ci-arrow" aria-hidden="true"></i>
         </a>
 
         <a href="https://github.com/jose2520" class="ci-item" target="_blank" rel="noopener noreferrer" role="listitem">
@@ -55,74 +57,88 @@
             <span class="ci-label">GitHub</span>
             <span class="ci-value">github.com/jose2520</span>
           </div>
+          <i class="fas fa-arrow-up-right-from-square ci-arrow" aria-hidden="true"></i>
         </a>
 
         <a href="https://www.linkedin.com/in/jose-de-carmen-d-901b39a4/" class="ci-item" target="_blank"
           rel="noopener noreferrer" role="listitem">
           <div class="ci-icon">
-            <i class="fab fa-linkedin" aria-hidden="true"></i>
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
           </div>
           <div class="ci-text">
             <span class="ci-label">LinkedIn</span>
             <span class="ci-value">linkedin.com/in/jose-de-carmen-d</span>
           </div>
+          <i class="fas fa-arrow-up-right-from-square ci-arrow" aria-hidden="true"></i>
         </a>
       </div>
       <!-- /contact-info -->
     </div>
     <!-- /contact-left -->
 
-    <!-- ── Sub-module 6.2: Contact form ── -->
+    <!-- ── Sub-module 7.2: Contact form ── -->
     <div class="contact-right reveal">
-      <form class="contact-form" id="contactForm" novalidate>
-        <!-- Field: Name -->
-        <div class="form-group">
-          <input type="text" id="fname" name="name" placeholder=" " autocomplete="off" required />
-          <label for="fname">
-            <i class="fas fa-user" aria-hidden="true"></i> <span data-i18n="contact.fname">Tu Nombre</span>
-          </label>
-        </div>
-
-        <!-- Field: Email -->
-        <div class="form-group">
-          <input type="email" id="femail" name="reply_to" placeholder=" " autocomplete="off" required />
-          <label for="femail">
-            <i class="fas fa-at" aria-hidden="true"></i> <span data-i18n="contact.femail">Tu Email</span>
-          </label>
-        </div>
-
-        <!-- Field: Message -->
-        <div class="form-group">
-          <textarea id="fmsg" name="message" rows="4" placeholder=" " required></textarea>
-          <label for="fmsg">
-            <i class="fas fa-comment-dots" aria-hidden="true"></i> <span data-i18n="contact.fmsg">¿Qué tienes en mente?</span>
-          </label>
-        </div>
-
-        <!-- Field: Auto time -->
-        <input type="hidden" id="ftime" name="time" value="" />
-
-        <!-- Submit button -->
-        <button type="submit" class="btn-send" aria-label="Enviar mensaje">
-          <span class="btn-text">
-            <i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="contact.btn">Enviar Mensaje</span>
+      <div class="contact-form-card">
+        <div class="contact-card-header" aria-hidden="true">
+          <span class="contact-terminal-label">
+            <i class="fas fa-terminal"></i> message.send()
           </span>
-          <span class="btn-loading" style="display: none" aria-live="polite">
-            <svg class="custom-loader" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-              <circle class="loader-path" cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3"
-                stroke-linecap="round"></circle>
-            </svg>
-            <span class="loading-text"><span data-i18n="contact.sending">Enviando</span><span class="loading-dots"></span></span>
-          </span>
-        </button>
-
-        <!-- Success message -->
-        <div class="form-success" id="formSuccess" role="alert" aria-live="assertive">
-          <i class="fas fa-check-circle" aria-hidden="true"></i>
-          <span data-i18n="contact.success">¡Mensaje enviado! Te responderé pronto</span>
+          <div class="contact-window-dots">
+            <span></span><span></span><span></span>
+          </div>
         </div>
-      </form>
-      <!-- /contact-form -->
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <!-- Field: Name -->
+          <div class="form-group">
+            <input type="text" id="fname" name="name" placeholder=" " autocomplete="name" required />
+            <label for="fname">
+              <i class="fas fa-user" aria-hidden="true"></i> <span data-i18n="contact.fname">Tu Nombre</span>
+            </label>
+          </div>
+
+          <!-- Field: Email -->
+          <div class="form-group">
+            <input type="email" id="femail" name="reply_to" placeholder=" " autocomplete="email" required />
+            <label for="femail">
+              <i class="fas fa-at" aria-hidden="true"></i> <span data-i18n="contact.femail">Tu Email</span>
+            </label>
+          </div>
+
+          <!-- Field: Message -->
+          <div class="form-group">
+            <textarea id="fmsg" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="fmsg">
+              <i class="fas fa-comment-dots" aria-hidden="true"></i> <span data-i18n="contact.fmsg">¿Qué tienes en mente?</span>
+            </label>
+          </div>
+
+          <!-- Field: Auto time -->
+          <input type="hidden" id="ftime" name="time" value="" />
+
+          <!-- Submit button -->
+          <button type="submit" class="btn-send" aria-label="Enviar mensaje">
+            <span class="btn-text">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="contact.btn">Enviar Mensaje</span>
+            </span>
+            <span class="btn-loading" style="display: none" aria-live="polite">
+              <svg class="custom-loader" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <circle class="loader-path" cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3"
+                  stroke-linecap="round"></circle>
+              </svg>
+              <span class="loading-text"><span data-i18n="contact.sending">Enviando</span><span class="loading-dots"></span></span>
+            </span>
+          </button>
+
+          <!-- Success message -->
+          <div class="form-success" id="formSuccess" role="alert" aria-live="assertive">
+            <i class="fas fa-check-circle" aria-hidden="true"></i>
+            <span data-i18n="contact.success">¡Mensaje enviado! Te responderé pronto</span>
+          </div>
+        </form>
+        <!-- /contact-form -->
+      </div>
+      <!-- /contact-form-card -->
     </div>
     <!-- /contact-right -->
   </div>

@@ -1,7 +1,8 @@
 /* ================================================================
   JOSE.DEV — CSS Modular Architecture
   File: tools.css
-  Purpose: Tools section styling — category grid with tool cards and tooltips.
+  Purpose: Tools section styling — modular bento compartment containers,
+           structured headers, and tactile tool slots.
    ================================================================ */
 
 /* ── TOOLS SECTION ────────────────────────────────────────────– */
@@ -27,334 +28,490 @@
   padding: 0 1.5rem;
 }
 
+/* ── BENTO COMPARTMENT GRID ───────────────────────────────────– */
 .tools-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+  align-items: stretch;
 }
 
 .tool-category {
-  background: rgba(20, 20, 25, 0.4);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 24px;
-  padding: 2rem;
-  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2), inset 0 1px 1px rgba(255, 255, 255, 0.05);
   position: relative;
-  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem 1.75rem 1.85rem;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(var(--red-rgb), 0.1), transparent 45%),
+    radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(165deg, rgba(18, 18, 25, 0.88), rgba(8, 8, 12, 0.94));
+  background-size: 100% 100%, 20px 20px, 100% 100%;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  transition: transform 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
 }
 
-[data-theme="light"] .tool-category {
-  background: rgba(255, 255, 255, 0.6);
-  border-color: rgba(0, 0, 0, 0.08);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+/* Top luminous accent rail */
+.tool-category::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 1.75rem;
+  right: 1.75rem;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--red), rgba(var(--red-rgb), 0.35) 55%, transparent);
+  opacity: 0.7;
+  transition: opacity 0.35s ease, box-shadow 0.35s ease;
+  pointer-events: none;
 }
 
 .tool-category:hover {
-  transform: translateY(-8px);
-  border-color: var(--red-soft, rgba(255, 0, 0, 0.4));
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 40px var(--red-glow, rgba(255, 0, 0, 0.15)), inset 0 1px 1px rgba(255, 255, 255, 0.1);
-}
-
-.tool-category::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 50%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
-  transform: skewX(-20deg);
-  transition: all 0.7s ease;
-  pointer-events: none;
-  z-index: 0;
+  transform: translateY(-4px);
+  border-color: rgba(var(--red-rgb), 0.34);
+  box-shadow:
+    0 22px 46px rgba(0, 0, 0, 0.42),
+    0 0 32px rgba(var(--red-rgb), 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.11);
 }
 
 .tool-category:hover::before {
-  left: 150%;
+  opacity: 1;
+  box-shadow: 0 0 14px var(--red-glow);
+}
+
+.tool-category--tech {
+  grid-column: 1 / -1;
+}
+
+[data-theme="light"] .tool-category {
+  background:
+    radial-gradient(circle at 0% 0%, rgba(var(--red-rgb), 0.08), transparent 45%),
+    radial-gradient(rgba(124, 92, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(165deg, rgba(255, 255, 255, 0.94), rgba(248, 245, 255, 0.92));
+  background-size: 100% 100%, 20px 20px, 100% 100%;
+  border-color: rgba(124, 92, 255, 0.15);
+  box-shadow:
+    0 12px 32px rgba(16, 12, 40, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="light"] .tool-category:hover {
+  border-color: rgba(124, 92, 255, 0.38);
+  box-shadow:
+    0 20px 42px rgba(16, 12, 40, 0.09),
+    0 0 28px rgba(124, 92, 255, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+/* ── CATEGORY HEADER ──────────────────────────────────────────– */
+.category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+
+.category-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 64px;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--red);
+  box-shadow: 0 0 10px var(--red-glow);
 }
 
 .category-title {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
-  font-size: 0.9rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  gap: 0.85rem;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
   color: var(--text);
-  margin-bottom: 2rem;
-  padding-bottom: 1rem;
-  position: relative;
-  z-index: 1;
+  margin: 0;
 }
 
-.category-title::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: linear-gradient(90deg, var(--red-soft, rgba(255, 0, 0, 0.5)), transparent);
-  border-radius: 2px;
-}
-
-.category-title i {
+.category-icon-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--red-soft);
+  border: 1px solid rgba(var(--red-rgb), 0.28);
   color: var(--red);
-  font-size: 1.4rem;
-  filter: drop-shadow(0 0 8px var(--red-glow, rgba(255, 0, 0, 0.5)));
-  animation: floatIcon 3s ease-in-out infinite;
-  display: inline-block;
-  will-change: transform;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+  box-shadow: 0 0 14px rgba(var(--red-rgb), 0.16);
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
 }
 
-@keyframes floatIcon {
-
-  0%,
-  100% {
-    transform: translateY(0px);
-  }
-
-  50% {
-    transform: translateY(-4px);
-  }
+.tool-category:hover .category-icon-box {
+  background: var(--red);
+  color: #ffffff;
+  transform: scale(1.06);
 }
 
+.category-count {
+  font-family: var(--font-code);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  line-height: 1.3;
+}
+
+[data-theme="light"] .category-count {
+  background: rgba(124, 92, 255, 0.07);
+  border-color: rgba(124, 92, 255, 0.16);
+  color: #5b4b8a;
+}
+
+/* ── TOOL SLOTS GRID ──────────────────────────────────────────– */
 .tools-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  flex: 1;
+  align-content: start;
+}
+
+.tool-category--lang .tools-list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tool-category--db .tools-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tool-category--tech .tools-list {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.9rem;
 }
 
 .tool-card {
-
-  border: 1px solid rgba(255, 255, 255, 0);
-  border-radius: 20px;
-  padding: 1rem 0.6rem;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 1rem 0.65rem 0.9rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.6rem;
+  justify-content: center;
+  gap: 0.65rem;
   cursor: default;
   position: relative;
-  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  transition: transform 0.28s cubic-bezier(0.23, 1, 0.32, 1),
+    background 0.28s ease,
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
 }
 
+[data-theme="light"] .tool-card {
+  background: rgba(124, 92, 255, 0.03);
+  border-color: rgba(124, 92, 255, 0.1);
+}
 
 .tool-card:hover {
-  transform: translateY(-6px) scale(1.05);
-  border-color: var(--red);
-  box-shadow: 0 12px 25px var(--red-glow, rgba(255, 0, 0, 0.3));
-  z-index: 2;
+  transform: translateY(-4px);
+  background: rgba(var(--red-rgb), 0.06);
+  border-color: rgba(var(--red-rgb), 0.45);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.28), 0 0 18px rgba(var(--red-rgb), 0.18);
+  z-index: 3;
+}
+
+[data-theme="light"] .tool-card:hover {
+  background: #ffffff;
+  border-color: rgba(124, 92, 255, 0.45);
+  box-shadow: 0 10px 22px rgba(124, 92, 255, 0.12);
 }
 
 .tool-card span {
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
-  font-weight: 500;
+  font-weight: 600;
   text-align: center;
+  line-height: 1.25;
+  transition: color 0.25s ease;
 }
 
+.tool-card:hover span {
+  color: var(--text);
+}
+
+/* Floating tooltip — unclipped since container uses overflow: visible */
 .tool-card::after {
   content: attr(data-tooltip);
   position: absolute;
-  top: -38px;
+  bottom: calc(100% + 10px);
   left: 50%;
-  transform: translateX(-50%) scale(0.8);
+  transform: translateX(-50%) translateY(4px);
   background: var(--card);
-  border: 1px solid var(--red);
+  border: 1px solid rgba(var(--red-rgb), 0.55);
   color: var(--text);
-  font-size: 0.72rem;
-  font-weight: 700;
-  padding: 0.35rem 0.7rem;
-  border-radius: 12px;
+  font-family: var(--font-code);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: 8px;
   white-space: nowrap;
   opacity: 0;
   pointer-events: none;
-  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  z-index: 10;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  z-index: 15;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
 
 .tool-card:hover::after {
   opacity: 1;
-  transform: translateX(-50%) scale(1);
+  transform: translateX(-50%) translateY(0);
 }
 
+/* Squircle Icon Wells */
 .tool-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.6rem;
-  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.1);
+  font-size: 1.45rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: transform 0.28s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.28s ease;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.12);
 }
 
 .tool-card:hover .tool-icon {
-  transform: rotate(15deg) scale(1.2);
+  transform: translateY(-2px) scale(1.08);
 }
 
+.tool-icon img,
 .tool-img-icon {
   width: 24px;
   height: 24px;
   object-fit: contain;
+  display: block;
 }
 
-/* Tool Icon Colors */
+.nativephp-svg {
+  filter: brightness(0) invert(1);
+}
+
+[data-theme="light"] .nativephp-svg {
+  filter: none;
+}
+
+/* ── TOOL ICON BRAND PALETTES ─────────────────────────────────– */
 .js-icon {
-  background: rgba(247, 223, 30, 0.15);
+  background: rgba(247, 223, 30, 0.14);
   color: #f7df1e;
+}
+[data-theme="light"] .js-icon {
+  background: rgba(234, 179, 8, 0.16);
+  color: #a16207;
 }
 
 .py-icon {
-  background: rgba(55, 118, 171, 0.15);
-  color: #3776ab;
+  background: rgba(55, 118, 171, 0.16);
+  color: #5ea3da;
+}
+[data-theme="light"] .py-icon {
+  color: #1d4ed8;
 }
 
 .php-icon {
-  background: rgba(119, 123, 179, 0.15);
-  color: #777bb3;
+  background: rgba(119, 123, 179, 0.16);
+  color: #9ba0db;
+}
+[data-theme="light"] .php-icon {
+  color: #4f46e5;
 }
 
 .ts-icon {
-  background: rgba(49, 120, 198, 0.15);
-  color: #3178c6;
+  background: rgba(49, 120, 198, 0.16);
+  color: #4f9cf9;
+}
+[data-theme="light"] .ts-icon {
+  color: #1d4ed8;
 }
 
 .html-icon {
-  background: rgba(227, 76, 38, 0.15);
-  color: #e34c26;
+  background: rgba(227, 76, 38, 0.16);
+  color: #f16529;
 }
 
 .sql-icon {
-  background: rgba(0, 149, 218, 0.15);
-  color: #0095da;
+  background: rgba(0, 149, 218, 0.16);
+  color: #38bdf8;
+}
+[data-theme="light"] .sql-icon {
+  color: #0369a1;
 }
 
 .react-icon {
-  background: rgba(97, 218, 251, 0.15);
+  background: rgba(97, 218, 251, 0.14);
   color: #61dafb;
+}
+[data-theme="light"] .react-icon {
+  color: #0891b2;
 }
 
 .node-icon {
-  background: rgba(104, 160, 99, 0.15);
-  color: #68a063;
+  background: rgba(104, 160, 99, 0.16);
+  color: #6cc24a;
+}
+[data-theme="light"] .node-icon {
+  color: #15803d;
 }
 
 .vue-icon {
-  background: rgba(65, 184, 131, 0.15);
+  background: rgba(65, 184, 131, 0.16);
   color: #41b883;
+}
+[data-theme="light"] .vue-icon {
+  color: #047857;
 }
 
 .angular-icon {
-  background: rgba(221, 0, 49, 0.15);
-  color: #dd0031;
+  background: rgba(221, 0, 49, 0.16);
+  color: #f43f5e;
 }
 
 .laravel-icon {
-  background: rgba(255, 45, 32, 0.15);
-  color: #ff2d20;
+  background: rgba(255, 45, 32, 0.16);
+  color: #ff4438;
 }
 
 .nativephp-icon {
-  background: rgba(119, 123, 179, 0.15);
-  color: #777bb3;
+  background: rgba(139, 92, 246, 0.16);
+  color: #c4b5fd;
 }
 
 .bootstrap-icon {
-  background: rgba(124, 58, 237, 0.15);
-  color: #7c3aed;
+  background: rgba(124, 58, 237, 0.16);
+  color: #a78bfa;
+}
+[data-theme="light"] .bootstrap-icon {
+  color: #6d28d9;
 }
 
 .rn-icon {
-  background: rgba(97, 218, 251, 0.1);
+  background: rgba(97, 218, 251, 0.14);
   color: #61dafb;
+}
+[data-theme="light"] .rn-icon {
+  color: #0891b2;
 }
 
 .flutter-icon {
-  background: rgba(84, 194, 234, 0.15);
+  background: rgba(84, 194, 234, 0.16);
   color: #54c2ea;
 }
 
 .csharp-icon {
-  background: rgba(155, 79, 150, 0.15);
-  color: #9b4f96;
+  background: rgba(155, 79, 150, 0.18);
+  color: #c084fc;
 }
 
 .dotnet-icon {
-  background: rgba(81, 43, 212, 0.15);
-  color: #512bd4;
+  background: rgba(81, 43, 212, 0.18);
+  color: #a78bfa;
 }
 
 .mysql-icon {
-  background: rgba(0, 117, 143, 0.15);
-  color: #00758f;
+  background: rgba(0, 117, 143, 0.16);
+  color: #38bdf8;
+}
+:root:not([data-theme="light"]) .mysql-icon i {
+  color: #38bdf8;
 }
 
 .mongo-icon {
-  background: rgba(71, 162, 72, 0.15);
-  color: #47a248;
+  background: rgba(71, 162, 72, 0.16);
+  color: #4ade80;
 }
 
 .pg-icon {
-  background: rgba(51, 103, 145, 0.15);
-  color: #336791;
+  background: rgba(51, 103, 145, 0.18);
+  color: #60a5fa;
 }
 
 .fire-icon {
-  background: rgba(255, 160, 0, 0.15);
-  color: #ffa000;
+  background: rgba(255, 160, 0, 0.16);
+  color: #fbbf24;
+}
+[data-theme="light"] .fire-icon {
+  color: #d97706;
 }
 
 .redis-icon {
-  background: rgba(220, 50, 47, 0.15);
-  color: #dc322f;
+  background: rgba(220, 50, 47, 0.16);
+  color: #f87171;
 }
 
 .git-icon {
-  background: rgba(240, 80, 51, 0.15);
+  background: rgba(240, 80, 51, 0.16);
   color: #f05033;
 }
 
 .nosql-icon {
-  background: rgba(71, 162, 72, 0.15);
-  color: #47a248;
+  background: rgba(71, 162, 72, 0.16);
+  color: #4ade80;
+}
+[data-theme="light"] .nosql-icon {
+  color: #15803d;
 }
 
 .phpadmin-icon {
-  background: rgba(119, 123, 179, 0.15);
-  color: #777bb3;
+  background: rgba(119, 123, 179, 0.16);
+  color: #9ba0db;
 }
 
 .mariadb-icon {
-  background: rgba(0, 117, 143, 0.15);
-  color: #00758f;
+  background: rgba(0, 117, 143, 0.16);
+  color: #38bdf8;
+}
+:root:not([data-theme="light"]) .mariadb-icon i {
+  color: #38bdf8;
 }
 
 .tailwind-icon {
-  background: rgba(6, 182, 212, 0.15);
-  color: #06b6d4;
+  background: rgba(6, 182, 212, 0.16);
+  color: #22d3ee;
 }
 
 .express-icon {
-  background: rgba(255, 255, 255, 0.15);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f0f0f8;
 }
 
 [data-theme="light"] .express-icon {
-  background: rgba(0, 0, 0, 0.15);
-  color: #000000;
+  background: rgba(15, 15, 26, 0.08);
+  color: #0f0f1a;
 }
 
 .axios-icon {
-  background: rgba(90, 41, 228, 0.15);
-  color: #5a29e4;
+  background: rgba(90, 41, 228, 0.16);
+  color: #a78bfa;
 }
 
 .ts-logo {
@@ -362,4 +519,65 @@
   font-size: 0.85rem;
   font-weight: 700;
   color: #3178c6;
+}
+
+/* ── RESPONSIVE ADJUSTMENTS ───────────────────────────────────– */
+@media (max-width: 960px) {
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-category--tech {
+    grid-column: auto;
+  }
+
+  .tool-category--lang .tools-list,
+  .tool-category--tech .tools-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .tool-category--db .tools-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .tool-category {
+    padding: 1.35rem 1.15rem 1.45rem;
+    border-radius: 20px;
+  }
+
+  .tool-category--lang .tools-list,
+  .tool-category--db .tools-list,
+  .tool-category--tech .tools-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .tool-card {
+    padding: 0.85rem 0.45rem;
+    border-radius: 14px;
+  }
+
+  .tool-card span {
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .tool-category--lang .tools-list,
+  .tool-category--db .tools-list,
+  .tool-category--tech .tools-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tool-category,
+  .tool-card,
+  .tool-icon,
+  .category-icon-box,
+  .tool-card::after {
+    transition: none;
+  }
 }
